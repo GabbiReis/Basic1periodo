@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Horário - Semana</title>
+  <style>
+    body{font-family:Segoe UI, Roboto, Arial; padding:20px; background:#f7f7f7}
+    table{border-collapse:collapse;width:100%;max-width:900px;margin:0 auto;background:#fff;border:1px solid #ddd}
+    th,td{border:1px solid #e3e3e3;padding:8px;text-align:center}
+    thead th{background:#f0f0f0}
+    tfoot th{background:#fafafa;font-weight:600}
+    abbr{cursor:help}
+    caption{margin-bottom:8px;font-weight:700}
+  </style>
+</head>
+<body>
+  <h1 style="text-align:center">Horário Semanal</h1>
+
+  <table>
+    <caption>Grade de aulas (Segunda a Sexta)</caption>
+    <thead>
+      <tr>
+        <th>Horário</th>
+        <th><abbr title="Segunda-feira">Seg</abbr></th>
+        <th><abbr title="Terça-feira">Ter</abbr></th>
+        <th><abbr title="Quarta-feira">Qua</abbr></th>
+        <th><abbr title="Quinta-feira">Qui</abbr></th>
+        <th><abbr title="Sexta-feira">Sex</abbr></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <th>08:00</th>
+        <td rowspan="2">Matemática</td>
+        <td>Química</td>
+        <td>Literatura</td>
+        <td>História</td>
+        <td>Inglês</td>
+      </tr>
+      <tr>
+        <th>09:00</th>
+        <!-- Segunda ocupada pelo rowspan acima -->
+        <td>Física</td>
+        <td>Redação</td>
+        <td>Educação Física</td>
+        <td>Artes</td>
+      </tr>
+      <tr>
+        <th>10:00</th>
+        <td>Filosofia</td>
+        <td>Matemática</td>
+        <td rowspan="2">Física</td>
+        <td colspan="2">Feira de Ciências (evento ocupando Qui e Sex)</td>
+      </tr>
+      <tr>
+        <th>11:00</th>
+        <td>Sociologia</td>
+        <td>Biologia</td>
+        <!-- Quarta ocupada pelo rowspan acima -->
+        <td>Música</td>
+        <td>Projeto</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <th colspan="5">Total de aulas por semana</th>
+        <th>20</th>
+      </tr>
+    </tfoot>
+  </table>
+
+  <p style="text-align:center;margin-top:12px;color:#555">Observações: algumas disciplinas ocupam dois horários seguidos (usando rowspan) e há um evento especial que ocupa dois dias (colspan).</p>
+</body>
+</html>
